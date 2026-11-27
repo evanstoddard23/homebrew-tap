@@ -1,8 +1,8 @@
 class Terragrunt < Formula
   desc "Thin wrapper for Terraform e.g. for locking state"
   homepage "https://github.com/gruntwork-io/terragrunt"
-  url "https://github.com/gruntwork-io/terragrunt/archive/refs/tags/v0.99.5.tar.gz"
-  sha256 "372fce15517952639089c259f5fa453fed103a58aec41ca8abe671af75e51fbe"
+  url "https://github.com/gruntwork-io/terragrunt/archive/refs/tags/v1.2.3.tar.gz"
+  sha256 "4f80482960f2ebbde94a0471e8fb0e805046ef31ef2f6c04716502bcef81a180"
   license "MIT"
 
   depends_on "go" => :build
